@@ -1,0 +1,1 @@
+Today , I installed laravel 5 on my linux with all the necessary files. Learned the basics w.r.t Routes , Views , Saas e.t.c
