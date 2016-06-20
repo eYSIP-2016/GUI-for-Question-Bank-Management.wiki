@@ -2,3 +2,17 @@
 
 1. Installed Laravel 5 on linux with all the necessary files.
 2. Learned the basics about Routes, Views, SaaS etc.
+
+## June 16,2016
+
+1.Created database in mysql
+2.Migrated database into laravel.
+
+## June 17,2016
+
+1.Made the connection with the database and the view
+2. Modified taskcontroller and projectcontroller.php
+
+## June 18,2016
+1.created different functions to acess the webpage in different
+2.Built many to one and one to many relationship in the my sql database
