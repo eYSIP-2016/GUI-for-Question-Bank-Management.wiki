@@ -20,3 +20,8 @@
 1. Created different functions to access the webpages wih different parameters other than id.
 
 2. Built many to one and one to many relationship in the my sql database.
+
+## June 19,2016
+
+1. Form validation along with database interaction.
+2. Route model binding and CSRF protection implementation.
