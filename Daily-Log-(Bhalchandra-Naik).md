@@ -1,3 +1,9 @@
+## June 20, 2016
+
+1. revised javascript concepts
+2. created gui for adding math symbols to text area  
+
+
 ## June 18, 2016
 
 1. Learned about Models in Laravel 
