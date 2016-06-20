@@ -21,7 +21,7 @@
 
 2. Built many to one and one to many relationship in the my sql database.
 
-## June 19,2016
+## June 20,2016
 
 1. Form validation along with database interaction.
 2. Route model binding and CSRF protection implementation.
