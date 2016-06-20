@@ -1,3 +1,9 @@
+## June 18, 2016
+
+1. Learned about Models in Laravel 
+2. Looked up and read about the google drive REST API for Revision history management
+
+
 ## June 17, 2016
 
 1. Created the Layout of the Home Page 
