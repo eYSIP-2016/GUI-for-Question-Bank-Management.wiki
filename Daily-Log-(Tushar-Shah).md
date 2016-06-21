@@ -24,5 +24,5 @@
 2. Route model binding and CSRF protection implementation.
 
 ## June 21,2016
-1. used Bootstrap loader for styling.
-2. Modified the views and started creating the schema
+1. Used Bootstrap loader for styling.
+2. Modified the views and started creating the schema.
