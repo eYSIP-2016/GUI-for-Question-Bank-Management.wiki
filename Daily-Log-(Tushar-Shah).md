@@ -22,3 +22,7 @@
 
 1. Form validation along with database interaction.
 2. Route model binding and CSRF protection implementation.
+
+## June 21,2016
+1. used Bootstrap loader for styling.
+2. Modified the views and started creating the schema
