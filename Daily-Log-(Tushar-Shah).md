@@ -26,3 +26,7 @@
 ## June 21,2016
 1. Used Bootstrap loader for styling.
 2. Modified the views and started creating the schema.
+
+## June 22,2016
+1. Began creating an interface for the GUI collectively.
+2. Modified the database access from the code.
