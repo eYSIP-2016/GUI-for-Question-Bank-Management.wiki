@@ -1,3 +1,21 @@
+## June 23, 2016
+
+1. Created GUI for creating a question
+2. Performed Normalization on rough schema
+
+
+## June 22, 2016
+
+1. Created basic GUI for User
+
+
+## June 21, 2016
+
+1. started creating rough draft for database schema
+2. enhanced the rough GUI for adding math symbols to text area
+3. Discussed and clarified project specifications with mentor
+
+
 ## June 20, 2016
 
 1. revised javascript concepts
