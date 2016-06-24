@@ -30,3 +30,7 @@
 ## June 22,2016
 1. Began creating an interface for the GUI collectively.
 2. Modified the database access from the code.
+
+## June 23,2016
+1. Database connections for Admin and Admin  homepage GUI creation began.
+
