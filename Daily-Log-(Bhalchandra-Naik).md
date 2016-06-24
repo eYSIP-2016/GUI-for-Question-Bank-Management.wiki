@@ -8,8 +8,8 @@
 
 1. Created GUI for creating a question
 2. Performed Normalization on rough schema
-![](/home/bhalchandra/Desktop/create.jpg)
-![](/home/bhalchandra/Pictures/create-2.jpg)
+![](https://photos.google.com/photo/AF1QipNyq2MEecWsKixb2a3NUSECsoCbQ1k_YCkfdmCp)
+![](https://photos.google.com/photo/AF1QipNZYAJo89Ho7tkorroyIJF3BHO8zVmVbaoD7kS4)
 
 
 ## June 22, 2016
